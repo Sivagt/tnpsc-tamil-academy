@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TNPSC Tamil Academy</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6fc;
+  color: #172554;
+}
+header {
+  background: #123675;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+nav {
+  background: #09234d;
+  padding: 14px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+.hero {
+  text-align: center;
+  padding: 35px 15px;
+  background: #dceaff;
+}
+.container {
+  padding: 20px;
+  max-width: 850px;
+  margin: auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 14px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px #ccd5e5;
+}
+button {
+  background: #1453a4;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+footer {
+  background: #123675;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>TNPSC தமிழ் அகாடமி</h1>
+  <p>உங்கள் வெற்றிக்கான கல்விப் பயணம்</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#subjects">பாடங்கள்</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>TNPSC தேர்வுக்குத் தயாராகுங்கள்!</h2>
+  <p>தினமும் படியுங்கள். அறிவை வளர்த்துக் கொள்ளுங்கள்.</p>
+  <button onclick="document.getElementById('subjects').scrollIntoView()">
+    பாடங்களைப் பார்க்க
+  </button>
+</section>
+
+<div class="container" id="subjects">
+  <h2>📚 பாடப்பிரிவுகள்</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🏛️ வரலாறு</h3>
+      <p>இந்திய மற்றும் தமிழ்நாடு வரலாறு</p>
+    </div>
+
+    <div class="card">
+      <h3>🔬 அறிவியல்</h3>
+      <p>அறிவியல் அடிப்படைகள்</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 புவியியல்</h3>
+      <p>இந்திய மற்றும் உலக புவியியல்</p>
+    </div>
+
+    <div class="card">
+      <h3>📖 பொது அறிவு</h3>
+      <p>முக்கிய பொது அறிவு தகவல்கள்</p>
+    </div>
+
+    <div class="card">
+      <h3>⚖️ அரசியல்</h3>
+      <p>இந்திய அரசியலமைப்பு</p>
+    </div>
+
+    <div class="card">
+      <h3>📝 தமிழ்</h3>
+      <p>தமிழ் இலக்கணம் மற்றும் இலக்கியம்</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="quiz">
+  <h2>🧠 தினசரி Quiz</h2>
+  <div class="card">
+    <p id="question">இந்தியாவின் அரசியலமைப்பு எப்போது அமலுக்கு வந்தது?</p>
+
+    <button onclick="check(0)">1947</button>
+    <button onclick="check(1)">1950</button>
+    <button onclick="check(2)">1952</button>
+
+    <h3 id="result"></h3>
+  </div>
+</div>
+
+<footer>
+  <p>TNPSC Tamil Academy</p>
+  <p>கல்வியே சிறந்த செல்வம்</p>
+</footer>
+
+<script>
+function check(answer) {
+  if (answer === 1) {
+    document.getElementById("result").innerText =
+      "சரியான பதில்! வாழ்த்துகள்.";
+  } else {
+    document.getElementById("result").innerText =
+      "மீண்டும் முயற்சி செய்யுங்கள்!";
+  }
+}
+</script>
+
+</body>
+</html>
