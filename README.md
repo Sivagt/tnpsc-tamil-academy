@@ -1,4 +1,3 @@
-# tnpsc-tamil-academy
 
 <!DOCTYPE html>
 <html lang="ta">
